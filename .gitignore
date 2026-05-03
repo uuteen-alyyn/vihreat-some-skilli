@@ -1,0 +1,14 @@
+# Karanteenikansio tuntemattomille skill-paketeille — ei koskaan committoituneeksi.
+# Säilytetään tämä rivi vaikka karanteeni olisi tyhjä.
+untrusted/
+
+# Aiemmin puretun .skill-paketin temp-kansiot
+_extracted/
+
+# Käyttäjäkohtainen reititystaulu jonka vihrea-konteksti-skilli luo.
+# Tämä on aina ehdokaskohtainen — ei jaeta repon kautta.
+.agents/
+
+# IDE-asetukset
+.vscode/
+.idea/

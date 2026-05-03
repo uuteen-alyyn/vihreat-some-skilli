@@ -1,0 +1,17 @@
+{
+  "name": "vihrea-viestinta",
+  "owner": "uuteen-alyyn",
+  "version": "0.1.0",
+  "description": "Suomenkieliset viestintä-skillit Vihreät-puolueen vaaliehdokkaille: sosiaalinen media, lehdistötiedotteet, mielipidekirjoitukset, kuvitus, julkaisukalenteri ja analyysi.",
+  "skills": [
+    "vihrea-konteksti",
+    "vihrea-hook",
+    "vihrea-some-julkaisu",
+    "vihrea-some-sarja",
+    "vihrea-perinteinen-media",
+    "vihrea-kuvitus",
+    "vihrea-julkaisukalenteri",
+    "vihrea-julkaisuanalyysi"
+  ],
+  "strict": false
+}
